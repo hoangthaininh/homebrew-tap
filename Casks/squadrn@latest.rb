@@ -4,25 +4,25 @@ cask "squadrn@latest" do
 
   binary "squadrn", target: "sqd"
 
-  version "0.8.0"
+  version "0.9.0"
 
   on_macos do
     on_arm do
-      sha256 "1748dd8c833c1eea9c6affe814013be8321f25c0bcf503cf234aaffd8b0dd176"
+      sha256 "04b029f27103c34db69840e6b382ff1b9e003089a0e8d3e6ee60fadef955b61a"
       url "https://github.com/hoangthaininh/squadrn-cli/releases/download/v#{version}/squadrn_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "326fb2dee6b48ffdc722b20254645fa60d3d37762209fa67900b39fe1d8f6703"
+      sha256 "d5c3e70fc5ef98e5e44f7763fdd3f63826d035f30bb608dde07ea8c4c2098423"
       url "https://github.com/hoangthaininh/squadrn-cli/releases/download/v#{version}/squadrn_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "760d1e1e4d53c9a672ea0b8747a0409fd87cbf67bfee96d9bb7fa8e490be8acf"
+      sha256 "d1892d5cf382f7e2add21efa4b678c4699f8bcb3bcb231e6710bf2c5e6519d3e"
       url "https://github.com/hoangthaininh/squadrn-cli/releases/download/v#{version}/squadrn_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "0c13ed0aee9a286a4cd93b8910cdbc9361d12a6dbadc0bfe009395eeb2dadd9d"
+      sha256 "4a4ba6c556ad789b4e18952ead136f78f4f12db40930b4e902ebf0fd929380e2"
       url "https://github.com/hoangthaininh/squadrn-cli/releases/download/v#{version}/squadrn_#{version}_linux_amd64.tar.gz"
     end
   end
